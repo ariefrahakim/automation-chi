@@ -1,0 +1,29 @@
+{
+  "name": "automation-cypress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:web": "cypress run --spec 'cypress/e2e/*.cy.js'",
+    "prettier-format": "prettier --write \"**/*.{js,jsx,json,ts,tsx,md}\"",
+    "cypress": "cypress run"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,json,md}": [
+      "prettier --write",
+      "git add"
+    ]
+  },
+  "keywords": [],
+  "author": "Arief Rahman Hakim",
+  "license": "ISC",
+  "description": "Automation code with Cypress",
+  "devDependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "cypress": "^14.4.1",
+    "cypress-file-upload": "^5.0.8",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.1.0",
+    "prettier": "^3.5.3"
+  }
+}
