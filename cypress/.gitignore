@@ -1,0 +1,34 @@
+# Cypress default output
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Cypress cache
+.cache/
+.cypress-cache/
+
+# Logs
+cypress/logs/
+
+# Node dependencies
+node_modules/
+
+# Environment files
+cypress.env.json
+*.local.json
+.env
+.env.*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
